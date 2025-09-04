@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.jobquest.Controller.SettingsController"
+      spacing="20"
+      alignment="TOP_CENTER"
+      style="-fx-padding: 30; -fx-background-color: #f9f9f9;">
+
+    <Label text="Settings"
+           style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+    <!-- Future settings area -->
+    <VBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 10;">
+        <Label text="Coming soon: themes, sounds, and reminders." style="-fx-text-fill: #7f8c8d;" />
+    </VBox>
+
+    <Button fx:id="logoutButton"
+            text="Log Out"
+            onAction="#handleLogout"
+            style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10; -fx-padding: 10 20;" />
+
+</VBox>

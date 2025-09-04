@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.image.*?>
+
+<VBox spacing="20" alignment="TOP_CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.jobquest.Controller.HomeController"
+      style="-fx-padding: 20; -fx-background-color: #f5f5f5;">
+
+    <!-- Top Bar -->
+    <HBox alignment="CENTER" style="-fx-padding: 10; -fx-background-color: #ffffff;">
+        <!-- Left: Profile Picture (ImageView) -->
+        <ImageView fx:id="profilePic" fitHeight="80" fitWidth="80" preserveRatio="true" />
+        <!-- Spacer to push center label -->
+        <Region HBox.hgrow="ALWAYS" />
+        <!-- Center: Label -->
+        <Label fx:id="streakLabel" style="-fx-font-size: 26; -fx-font-weight: bold; -fx-text-fill: #fc7102;"
+               text="🔥 3-Day Streak!"/>
+        <!-- Spacer to push right label -->
+        <Region HBox.hgrow="ALWAYS" />
+        <!-- Right: Label -->
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <Label fx:id="levelLabel" text="3"
+                   style="-fx-font-size: 18; -fx-font-weight: bold;" />
+
+            <VBox alignment="CENTER">
+                <Label fx:id="xpLabel" text="350 / 500 XP"
+                       style="-fx-font-size: 12; -fx-font-weight: bold;" />
+                <ProgressBar fx:id="xpProgressBar" prefWidth="125" progress="0.5"
+                             style="-fx-accent: #0cf107;" />
+            </VBox>
+        </HBox>
+    </HBox>
+
+    <!-- Greeting & Quote -->
+    <Label fx:id="greetingLabel" style="-fx-font-size: 26; -fx-font-weight: bold;"/>
+    <Label fx:id="quoteLabel" style="-fx-font-size: 14; -fx-font-style: italic;"/>
+
+    <!-- Dynamic Game Board -->
+    <Pane fx:id="gameBoardPane" prefHeight="400" prefWidth="300"
+          style="-fx-background-color: #08c7f5; -fx-border-color: #bdc3c7; -fx-border-radius: 10;"/>
+
+    <!-- Bottom Section for Daily Tasks and Weekly Stats -->
+    <HBox alignment="CENTER" spacing="40" style="-fx-padding: 20 0 0 0;">
+
+        <!-- Daily Tasks -->
+        <VBox spacing="10" alignment="TOP_LEFT">
+
+            <HBox alignment="CENTER_LEFT" spacing="5">
+                <Label text="Daily Tasks"
+                       style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #34495e; -fx-underline: true"/>
+                <Label fx:id="dailyResetIcon" text="🕓" style="-fx-font-size: 18;"/>
+            </HBox>
+
+            <VBox fx:id="dailyTasksContainer" spacing="8"/>
+        </VBox>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <!-- Weekly Stats -->
+        <VBox spacing="10" alignment="TOP_LEFT">
+
+            <HBox alignment="CENTER_LEFT" spacing="5">
+                <Label text="Weekly Stats"
+                       style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #34495e; -fx-underline: true"/>
+                <Label fx:id="weeklyResetIcon" text="🕓" style="-fx-font-size: 18;"/>
+            </HBox>
+
+            <VBox fx:id="weeklyStatsContainer" spacing="8"/>
+        </VBox>
+    </HBox>
+
+</VBox>

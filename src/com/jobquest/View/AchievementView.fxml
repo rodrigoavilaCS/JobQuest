@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.jobquest.Controller.AchievementController"
+      alignment="TOP_CENTER" spacing="15"
+      style="-fx-padding: 20; -fx-background-color: #f5f5f5;">
+
+    <!-- Back Button -->
+    <HBox alignment="TOP_LEFT" prefWidth="100">
+        <Button text="← Back" onAction="#handleBack"
+                style="-fx-background-color: transparent; -fx-font-size: 14; -fx-text-fill: #2C3E50;" />
+    </HBox>
+
+    <!-- Title -->
+    <Label text="🏆 Achievements" style="-fx-font-size: 22; -fx-font-weight: bold;" />
+
+    <!-- Scrollable Content -->
+    <ScrollPane fitToWidth="true" prefHeight="600">
+        <VBox fx:id="achievementsContainer" spacing="15" style="-fx-padding: 10;" />
+    </ScrollPane>
+
+</VBox>

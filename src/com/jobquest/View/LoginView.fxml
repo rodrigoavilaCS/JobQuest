@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" alignment="CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.jobquest.Controller.LoginController"
+      style="-fx-padding: 40; -fx-background-color: #f5f5f5;">
+
+    <Label text="Welcome Back!" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="usernameField" promptText="Username" prefWidth="250"/>
+    <PasswordField fx:id="passwordField" promptText="Password" prefWidth="250"/>
+
+    <Button text="Log In" fx:id="loginButton" prefWidth="200" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+    <Label text="Don't have an account? Sign up" fx:id="signupRedirectLabel" style="-fx-font-size: 12px; -fx-text-fill: #2ecc71; -fx-underline: true;"/>
+
+</VBox>

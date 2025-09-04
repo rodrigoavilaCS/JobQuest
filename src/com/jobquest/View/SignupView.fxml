@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" alignment="CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.jobquest.Controller.SignupController"
+      style="-fx-padding: 40; -fx-background-color: #f5f5f5;">
+
+    <Label text="Create Your Account" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="usernameField" promptText="Username" prefWidth="250" />
+    <PasswordField fx:id="passwordField" promptText="Password" prefWidth="250" />
+
+    <Button text="Sign Up" fx:id="signupButton" prefWidth="200" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold;" />
+
+    <Label text="Already have an account? Log in instead" fx:id="loginRedirectLabel" style="-fx-font-size: 12px; -fx-text-fill: #3498db; -fx-underline: true;"/>
+
+</VBox>
